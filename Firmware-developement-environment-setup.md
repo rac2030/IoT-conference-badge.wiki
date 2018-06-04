@@ -13,6 +13,8 @@ My settings are:
 
     "arduino.path": "/home/rac/Downloads/electronics/arduino-1.8.5",
     "arduino.commandPath": "arduino"
+    "C_Cpp.intelliSenseEngine": "Tag Parser"
+
 ## Get ESP32 core
 https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/debian_ubuntu.md
 
