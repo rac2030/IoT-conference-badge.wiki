@@ -15,7 +15,8 @@ Brainstorm about the Software components we need.
 
 
 ## Nice to have
-
+### Web or Mobile frontend
+* Small Application that allows anonymous users to scan the serial QR and set what name should be displayed
 
 
 # Firmware
@@ -36,6 +37,7 @@ Brainstorm about the Software components we need.
 * Connect to Kraftwerk wifi
 ## Nice to have
 ### Display functions
+* With a Key press combination, display the serial QR again
 * With a button press, cycle trough the sponsor logos. This might be challenging because of the available space on the badge itself
 * Simple pong, snake, TicTacToe or similar game which makes use of the buttons and is suitable for the EPD
 
