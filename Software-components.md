@@ -33,6 +33,7 @@ Brainstorm about the Software components we need.
 * With a button press, display all sensor data
 ## Communication
 * Wake up if sleeping and pull new messages from the backend, if there is one display it and otherwise go back to sleep
+* Connect to Kraftwerk wifi
 ## Nice to have
 ### Display functions
 * With a button press, cycle trough the sponsor logos. This might be challenging because of the available space on the badge itself
