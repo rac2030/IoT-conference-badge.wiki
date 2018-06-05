@@ -26,7 +26,7 @@ Brainstorm about the Software components we need.
 ### Basics
 * Monitor buttons and trigger action accordingly
 ### Display functions
-* If no display name set yet, show QR code or barcode with serial number for scanning
+* [#3](../../issues/3) If no display name set yet, show QR code or barcode with serial number for scanning
 * When action displayName gets received, it will need to display this name accordingly
 * when action messageDisplay gets received, it will scroll the message on the display until one of the buttons gets pressed, after that it will resume in standard mode which displays the name.
 * With a button press, display the MakeZurich logo
