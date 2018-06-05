@@ -16,8 +16,8 @@ Brainstorm about the Software components we need.
 
 ## Nice to have
 ### Web or Mobile frontend
-* Small Application that allows anonymous users to scan the serial QR and set what name should be displayed
-
+* Small Application that allows anonymous users to scan the serial QR and set what name should be displayed (dependent on firmware ability to redisplay serial QR)
+* Voting application (dependent on firmware to have interactive voting queries)
 
 # Firmware
 ## Must have
