@@ -34,38 +34,6 @@ My settings are:
     "arduino.commandPath": "arduino"
     "C_Cpp.intelliSenseEngine": "Tag Parser"
 
-arduino.json:
-
-        {
-            "sketch": "buttonWithInterrupt.ino",
-            "output": "build",
-            "board": "espressif:esp32:nina_w10",
-            "configuration": "UploadSpeed=921600",
-            "port": "/dev/ttyUSB0"
-        }
-
-c_cpp_properties.json:
-
-        {
-            "configurations": [
-                {
-                    "name": "Linux",
-                    "includePath": [
-                        "/home/rac/Arduino/hardware/espressif/esp32/cores/esp32"
-                    ],
-                    "browse": {
-                        "limitSymbolsToIncludedHeaders": false,
-                        "path": [
-                            "/home/rac/Arduino/hardware/espressif/esp32/cores/esp32",
-                            "/home/rac/Arduino/hardware/espressif/esp32/libraries/Wire/src"
-                        ]
-                    },
-                    "intelliSenseMode": "clang-x64"
-                }
-            ],
-            "version": 4
-        }
-
 </details>
 
 ## Pinout diagram
@@ -88,8 +56,10 @@ Now let's test our setup with the `Hello World` of ESPs, the WiFi Scan.
 * Leave `Tools > Upload speed` should stay at default value (`921600`)
 * Leave `Tools > Programmer` with the default (`AVRISP mkII`)
 * Open the example code: go to `File > Examples for u-blox NINA-W10 series (ESP32) > WiFi > WiFi Scan`.
-* Open the `Serial Monitor` and select speed of `115200 baud` in the status bar.
 * Click `Upload`
-* Once the IDE says `Done uploading`, press the `RESET` button on your NINA breakout
+* While the IDE is connecting to the board (`Connecting........_____....._____.`), press and hold `BOOT` and press `RESET once (while still holding `BOOT` depressed).
+* Wait until the IDE says `Done uploading`.
+* Open the `Serial Monitor` and select speed of `115200 baud` in the status bar.
+* Press the `RESET` button on your NINA breakout.
 * Behold the wonders of modern world unfold in front of your eyes in the form of the wifi names of all your neighbours' networks.
 * Do a little dance. 👯 
