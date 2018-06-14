@@ -55,7 +55,7 @@ Now let's test our setup with the `Hello World` of ESPs, the WiFi Scan.
 * Leave `Tools > Programmer` with the default (`AVRISP mkII`).
 * Open the example code: go to `File > Examples for u-blox NINA-W10 series (ESP32) > WiFi > WiFi Scan`.
 * Click `Upload`.
-* While the IDE is connecting to the board (`Connecting........_____....._____.`), press and hold `BOOT` and press `RESET once (while still holding `BOOT` depressed).
+* While the IDE is connecting to the board (`Connecting........_____....._____.`), press and hold `BOOT` and press `RESET` once (while still holding `BOOT` depressed).
 * Wait until the IDE says `Done uploading`.
 * Open the `Serial Monitor` and select speed of `115200 baud` in the status bar.
 * Press the `RESET` button on your NINA breakout.
