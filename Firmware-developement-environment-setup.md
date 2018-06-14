@@ -16,7 +16,12 @@ My settings are:
     "C_Cpp.intelliSenseEngine": "Tag Parser"
 
 ## Get ESP32 core
-https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/debian_ubuntu.md
+
+Instructions for:
+* [Debian/Ubuntu](https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/debian_ubuntu.md)
+* [Mac](https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/mac.md)
+* [Windows](https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/windows.md)
+
 
 
 
