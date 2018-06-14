@@ -40,9 +40,9 @@ It is always useful to keep the pinout diagram at hand for reference:
 
 ![NINA Breakout pinout](http://rac.su/project/nina-w102-minimal-breakout/pinout-diagram.png)
 
-## Code examples
+# Code examples
 
-### Hello NINA World
+## Hello NINA World
 
 Now let's test our setup with the `Hello World` of ESPs, the WiFi Scan.
 
