@@ -32,6 +32,39 @@ My settings are:
     "arduino.commandPath": "arduino"
     "C_Cpp.intelliSenseEngine": "Tag Parser"
 
+
+arduino.json:
+
+        {
+            "sketch": "buttonWithInterrupt.ino",
+            "output": "build",
+            "board": "espressif:esp32:nina_w10",
+            "configuration": "UploadSpeed=921600",
+            "port": "/dev/ttyUSB0"
+        }
+
+c_cpp_properties.json:
+
+        {
+            "configurations": [
+                {
+                    "name": "Linux",
+                    "includePath": [
+                        "/home/rac/Arduino/hardware/espressif/esp32/cores/esp32"
+                    ],
+                    "browse": {
+                        "limitSymbolsToIncludedHeaders": false,
+                        "path": [
+                            "/home/rac/Arduino/hardware/espressif/esp32/cores/esp32",
+                            "/home/rac/Arduino/hardware/espressif/esp32/libraries/Wire/src"
+                        ]
+                    },
+                    "intelliSenseMode": "clang-x64"
+                }
+            ],
+            "version": 4
+        }
+
 </details>
 
 # Pinout diagram
