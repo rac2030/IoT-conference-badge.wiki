@@ -1,12 +1,31 @@
-W.I.P.
-Documenting as building it locally ;-)
+# How to setup your development environment
 
-# Setup basic tools needed
-## Arduino IDE
+## Configure basic tools needed
+
+### Arduino IDE
+
+First install the Arduino IDE (_NOT the Arduino Web Editor_):
+
 https://www.arduino.cc/en/Main/Software
-## Visual Studio code
+
+### ESP32 core
+
+Now you need to instal Arduino ESP32 core. Use the following instructions depending on your operating system:
+
+* [Debian/Ubuntu](https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/debian_ubuntu.md), [Fedora](https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/fedora.md), [OpenSUSE](https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/opensuse.md)
+* [Mac](https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/mac.md)
+* [Windows](https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/windows.md)
+
+
+<details>
+<summary>Optional: Visual Studio Code</summary>
+
+### Visual Studio code
+
 https://code.visualstudio.com/download
-* open it and on the Marketplace, search for Arduino and install the extension from Microsoft.
+
+You can use Visual Studio Code in combination with Arduino to write your firmware on VS Code:
+* Open it, go to the *Marketplace*, search for `Arduino` and install the extension from Microsoft.
 * Open user settings and configure the path to the installed Arduino IDE and the arduino starter (see https://github.com/Microsoft/vscode-arduino)
 
 My settings are:
@@ -15,13 +34,30 @@ My settings are:
     "arduino.commandPath": "arduino"
     "C_Cpp.intelliSenseEngine": "Tag Parser"
 
-## Get ESP32 core
+</details>
 
-Instructions for:
-* [Debian/Ubuntu](https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/debian_ubuntu.md)
-* [Mac](https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/mac.md)
-* [Windows](https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/windows.md)
+## Pinout diagram
 
+It is always useful to keep the pinout diagram at hand for reference:
 
+![NINA Breakout pinout](http://rac.su/project/nina-w102-minimal-breakout/pinout-diagram.png)
 
+## Code examples
 
+### Hello NINA World
+
+Now let's test our setup with the `Hello World` of ESPs, the WiFi Scan.
+
+* Connect an FTDI programmer to NINA breakout (see pinout for reference on how to connect, but standard FTDI header is 1-to-1 match to the breakout header)
+* Plug the FTDI programmer board to your computer.
+* Open Arduino IDE
+* Open the menu `Tools > Board`, and select the `u-blox NINA-W10 series (ESP32)`
+* Open the menu `Tools > Port`, and select the one your board is connected to.
+* Leave `Tools > Upload speed` should stay at default value (`921600`)
+* Leave `Tools > Programmer` with the default (`AVRISP mkII`)
+* Open the example code: go to `File > Examples for u-blox NINA-W10 series (ESP32) > WiFi > WiFi Scan`.
+* Open the `Serial Monitor` and select speed of `115200 baud` in the status bar.
+* Click `Upload`
+* Once the IDE says `Done uploading`, press the `RESET` button on your NINA breakout
+* Behold the wonders of modern world unfold in front of your eyes in the form of the wifi names of all your neighbours' networks.
+* Do a little dance. 👯 
