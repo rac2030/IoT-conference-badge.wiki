@@ -1,14 +1,12 @@
-# How to setup your development environment
+# Configure basic tools needed
 
-## Configure basic tools needed
-
-### Arduino IDE
+## Arduino IDE
 
 First install the Arduino IDE (_NOT the Arduino Web Editor_):
 
 https://www.arduino.cc/en/Main/Software
 
-### ESP32 core
+## ESP32 core
 
 Now you need to instal Arduino ESP32 core. Use the following instructions depending on your operating system:
 
@@ -20,7 +18,7 @@ Now you need to instal Arduino ESP32 core. Use the following instructions depend
 <details>
 <summary>Optional: Visual Studio Code</summary>
 
-### Visual Studio code
+## Visual Studio code
 
 https://code.visualstudio.com/download
 
@@ -36,7 +34,7 @@ My settings are:
 
 </details>
 
-## Pinout diagram
+# Pinout diagram
 
 It is always useful to keep the pinout diagram at hand for reference:
 
@@ -48,15 +46,15 @@ It is always useful to keep the pinout diagram at hand for reference:
 
 Now let's test our setup with the `Hello World` of ESPs, the WiFi Scan.
 
-* Connect an FTDI programmer to NINA breakout (see pinout for reference on how to connect, but standard FTDI header is 1-to-1 match to the breakout header)
+* Connect an FTDI programmer to NINA breakout (see pinout for reference on how to connect, but standard FTDI header is 1-to-1 match to the breakout header).
 * Plug the FTDI programmer board to your computer.
-* Open Arduino IDE
-* Open the menu `Tools > Board`, and select the `u-blox NINA-W10 series (ESP32)`
+* Open Arduino IDE.
+* Open the menu `Tools > Board`, and select the `u-blox NINA-W10 series (ESP32)`.
 * Open the menu `Tools > Port`, and select the one your board is connected to.
-* Leave `Tools > Upload speed` should stay at default value (`921600`)
-* Leave `Tools > Programmer` with the default (`AVRISP mkII`)
+* Leave `Tools > Upload speed` should stay at default value (`921600`).
+* Leave `Tools > Programmer` with the default (`AVRISP mkII`).
 * Open the example code: go to `File > Examples for u-blox NINA-W10 series (ESP32) > WiFi > WiFi Scan`.
-* Click `Upload`
+* Click `Upload`.
 * While the IDE is connecting to the board (`Connecting........_____....._____.`), press and hold `BOOT` and press `RESET once (while still holding `BOOT` depressed).
 * Wait until the IDE says `Done uploading`.
 * Open the `Serial Monitor` and select speed of `115200 baud` in the status bar.
