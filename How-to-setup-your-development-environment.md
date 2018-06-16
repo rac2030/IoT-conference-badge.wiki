@@ -87,6 +87,9 @@ It is always useful to keep the pinout diagram at hand for reference:
 ![NINA Breakout pinout](http://rac.su/project/nina-w102-minimal-breakout/pinout-diagram.png)
 
 # Code examples
+There are a couple code examples which where created during firmware development of the badge. Some will work standalone on any ESP32 but might need some changes, they are only tested on the MakeZurich 2018 Badge.
+
+You can find them @ https://github.com/rac2030/IoT-conference-badge/tree/master/firmware/examples
 
 ## Hello NINA World
 
